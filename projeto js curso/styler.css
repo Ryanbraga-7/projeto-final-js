@@ -1,0 +1,14 @@
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+li {
+    margin: 10px;
+    list-style: none;
+}
+
+.concluida {
+    text-decoration: line-through;
+    color: gray;
+}
